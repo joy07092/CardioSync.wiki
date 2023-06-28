@@ -18,7 +18,7 @@ Here details of the CardiacSync app is shown
 * [Javadoc](google.com)
 * [Mockup](google.com)
 # Final Project Video
-* [Cardiac Sync app Demo](google.com)
+* [Cardiac Sync app Demo](https://youtu.be/SL0hS2bnFbQ)
 
 # Testing Video (UI, Intent, Continuous Integration Testing)
 * [UI Testing Video](google.com)
