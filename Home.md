@@ -1,6 +1,6 @@
-# Welcome to CardiaSync Wiki!!
+# Welcome to CardioSync Wiki!!
 
-Here details of the CardiacSync app is shown
+Here details of the CardioSync app is shown
 
 
 # Team Members
@@ -10,19 +10,19 @@ Here details of the CardiacSync app is shown
 |![rsz_2rsz_photo_2023-06-16_20-29-51](https://github.com/joy07092/CardioSync/assets/126981963/32979721-f2c1-4c51-b7da-334a8aef5007) | ![rsz_64a58d136bb9c](https://github.com/joy07092/CardioSync/assets/126981963/de12309b-d5f9-4524-b57f-4fc32dc1a477)| 
 |**Irhamul Islam** |**Imtiag Hossin Joy**|
 |  **Roll** : **1907093** | **Roll** : **1907092** |
-|  **Github Profile** : [irham](https://github.com/Irham1907093)| **Github Profile** : [Joy](https://github.com/joy07092) |
+|  **Github Profile** : [Irham](https://github.com/Irham1907093)| **Github Profile** : [Joy](https://github.com/joy07092) |
 
 # Important Links
 * [UML](google.com)
-* [Task Distribution](google.com)
+* [Task Distribution](https://github.com/users/joy07092/projects/1)
 * [Javadoc](google.com)
-* [Mockup](google.com)
-# Final Project Video
-* [Cardiac Sync app Demo](https://youtu.be/SL0hS2bnFbQ)
 
-# Testing Video (UI, Intent, Continuous Integration Testing)
-* [UI Testing Video](google.com)
-* [Unit And continuous integration Testing Video](google.com)
+# Final Project Video
+* [CardioSync App Demo](https://youtu.be/SL0hS2bnFbQ)
+
+# Testing Video (Unit Testing, Intent Testing)
+* [Intent Testing Video](https://youtu.be/cknDmL0oReA)
+* [Unit Testing Video](https://youtu.be/8FlU9fl2LPQ)
 
 
 
