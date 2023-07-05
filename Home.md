@@ -15,7 +15,7 @@ Here details of the CardioSync app is shown
 # Important Links
 * [UML](google.com)
 * [Task Distribution](https://github.com/users/joy07092/projects/1)
-* [Javadoc](google.com)
+* [Javadoc](https://joy07092.github.io/CardioSync/)
 
 # Final Project Video
 * [CardioSync App Demo](https://youtu.be/SL0hS2bnFbQ)
