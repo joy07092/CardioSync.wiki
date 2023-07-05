@@ -21,9 +21,8 @@ Here details of the CardioSync app is shown
 * [CardioSync App Demo](https://youtu.be/SL0hS2bnFbQ)
 
 # Testing Video (Unit Testing, Intent Testing)
-* [Intent Testing Video](https://youtu.be/cknDmL0oReA)
 * [Unit Testing Video](https://youtu.be/8FlU9fl2LPQ)
-
+* [Intent Testing Video](https://youtu.be/cknDmL0oReA)
 
 
 
