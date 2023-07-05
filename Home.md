@@ -7,7 +7,8 @@ Here details of the CardiacSync app is shown
 
 | Member 1 | Member 2 |
 | --- | --- |
-|![rsz_2rsz_photo_2023-06-16_20-29-51](https://github.com/joy07092/CardioSync/assets/126981963/32979721-f2c1-4c51-b7da-334a8aef5007) |![rsz_2rsz_photo_2023-06-16_20-29-51](https://github.com/joy07092/CardioSync/assets/126981963/32979721-f2c1-4c51-b7da-334a8aef5007) | 
+|![rsz_2rsz_photo_2023-06-16_20-29-51](https://github.com/joy07092/CardioSync/assets/126981963/32979721-f2c1-4c51-b7da-334a8aef5007) | 
+![joy](https://github.com/joy07092/CardioSync/assets/126981963/48df7644-8d12-4be5-95e6-7e50cc51d516)| 
 |**Irhamul Islam** |**Imtiag Hossin Joy**|
 |  **Roll** : **1907093** | **Roll** : **1907092** |
 |  **Github Profile** : [irham](https://github.com/Irham1907093)| **Github Profile** : [Joy](https://github.com/joy07092) |
