@@ -13,7 +13,7 @@ Here details of the CardioSync app is shown
 |  **Github Profile** : [Irham](https://github.com/Irham1907093)| **Github Profile** : [Joy](https://github.com/joy07092) |
 
 # Important Links
-* [UML](google.com)
+* [UML](https://github.com/joy07092/CardioSync/assets/126981963/8af09483-91fb-4a74-ac40-15acd6920d81)
 * [Task Distribution](https://github.com/users/joy07092/projects/1)
 * [Javadoc](https://joy07092.github.io/CardioSync/)
 
@@ -23,6 +23,7 @@ Here details of the CardioSync app is shown
 # Testing Video (Unit Testing, Intent Testing)
 * [Unit Testing Video](https://youtu.be/8FlU9fl2LPQ)
 * [Intent Testing Video](https://youtu.be/cknDmL0oReA)
+
 
 
 
