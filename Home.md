@@ -13,7 +13,7 @@ Here details of the CardioSync app is shown
 |  **Github Profile** : [Irham](https://github.com/Irham1907093)| **Github Profile** : [Joy](https://github.com/joy07092) |
 
 # Important Links
-* ![UML](https://github.com/joy07092/CardioSync/assets/126981963/95730f4e-ffba-463d-a2dc-59ab6a6dcfd7)
+* [UML](https://github.com/joy07092/CardioSync/assets/126981963/95730f4e-ffba-463d-a2dc-59ab6a6dcfd7)
 * [Task Distribution](https://github.com/users/joy07092/projects/1)
 * [Javadoc](https://joy07092.github.io/CardioSync/)
 
